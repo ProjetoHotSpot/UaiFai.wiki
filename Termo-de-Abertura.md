@@ -17,5 +17,7 @@ Propomos que o Termo de Abertura do Projeto contenha:
 * · Riscos
 * · Orçamento do Projeto
 
+Documento de Abertura de Projeto Desenvolvido na Disciplina de Gerenciamento de Projeto, ministrado pela Professora Daniela Barros.
+
 [https://www.dropbox.com/s/f1v2rh0b74w5i35/TERMO%20DE%20ABERTURA%20-%20EC8_SE.pdf?dl=0](Termo de Abertura do Projeto)
 
