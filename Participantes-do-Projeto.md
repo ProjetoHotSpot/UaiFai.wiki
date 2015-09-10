@@ -9,6 +9,6 @@
 * 2. Fábio Gomes Vieira
 * 3. Fábio Junior Miranda
 * 4. Mickael Henrique
-* 5. Pablo Miguel Rafael
-* 6. Lopes Marioza
+* 5. Pablo Miguel
+* 6. Rafael Lopes Marioza
 * 7. Rodolfo Quintão
