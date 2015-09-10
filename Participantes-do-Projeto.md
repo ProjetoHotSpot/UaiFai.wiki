@@ -10,6 +10,6 @@
 1. [Fábio Gomes Vieira](https://github.com/fabiogomesvieira)
 1. [Fábio Junior Miranda](https://github.com/fabiojrmiranda)
 1. [Mickael Henrique](https://github.com/MickaelHenrique)
-1. Pablo Miguel
+1. [Pablo Miguel](https://github.com/PabloMiguel19)
 1. [Rafael Lopes Marioza](https://github.com/rmarioza)
 1. [Rodolfo Quintão](https://github.com/rodolfoquintao)
