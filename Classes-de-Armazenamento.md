@@ -5,6 +5,7 @@ Para armazenamento dos dados necessários à execução um programa aloca memór
 ## A Classe extern
 ### Usado para variáveis globais.
 Indica que a variável em questão é a mesma que já está sendo declarada em um outro módulo ou arquivo do programa.
+
 **Razão:**
 
 Em "C" uma variável global só é global dentro de um arquivo de programa. Em outros arquivos ou módulos do mesmo program, ela é desconhecida.
