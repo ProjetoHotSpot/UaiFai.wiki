@@ -12,7 +12,7 @@ Nome do Projeto: |   Data:
 
 #### `Designers`
 
->* ~~[Pablo Miguel]~~ 
+>* [Pablo Miguel] (https://github.com/PabloMiguel19)
 >* [Rodolfo Quintão] (https://github.com/rodolfoquintao)
 
 #### `Documentação`
