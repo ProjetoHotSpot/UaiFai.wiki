@@ -1,14 +1,14 @@
-                                          **Sobre o Software**
+                                         ### Sobre o Software
 É um projeto interdisciplinar, que está sendo desenvolvido por alunos do 8º período de Engenharia de Computação da Faculdade Presidente Antônio Carlos de Conselheiro Lafaiete - MG.
 
 O intuito do projeto é criar um software é que ira controlar a rede e ajudar a divulgação do estabelecimento.
 
 
-                                              **Objetivo**
+                                           ###   Objetivo
 É ajudar a divulgar o estabelecimento, e também a facilitar o acesso dos usuários a internet, sem ter que usar senha para a conexão.
                                       
 
-                                   **Como funciona o Software UaiFai**
+                                    ### Como funciona o Software UaiFai
 
 1 - O cliente chega no estabelecimento e encontra a rede wifi livre (acesso sem uso de senha). Assim que se conecta ele é direcionado para a fanpage.
 
