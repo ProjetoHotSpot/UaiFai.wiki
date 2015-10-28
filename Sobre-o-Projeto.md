@@ -15,3 +15,21 @@ O intuito do projeto é criar um software é que ira controlar a rede e ajudar a
 2 - Na fanpage, o cliente encontra os cadapios os eventos, e sera pedido para cliente ajudar a divulgar nas redes sociais o estabelecimento.
 
 3 - Logo depois que ele ajudou a divulgar, seu acesso a internet sera liberado.
+
+##  **Participantes do projeto**
+
+#### Programadores
+
+* [Fábio Gomes] (https://github.com/fabiogomesvieira)
+* [Mickael Henrique] (https://github.com/MickaelHenrique)
+
+#### Designers
+
+* [Pablo Miguel] (https://github.com/PabloMiguel19)
+* [Rodolfo Quintão] (https://github.com/rodolfoquintao)
+
+#### Documentação
+
+* [Alexandre Braga] (https://github.com/alexandrebraga)
+* [Fábio Junior] (https://github.com/fabiojrmiranda)
+* [Rafael Marioza] (https://github.com/rmarioza)
